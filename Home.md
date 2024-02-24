@@ -5,3 +5,5 @@ Burada requirement stage'i tamamlayacağız.
 
 [Project Specification Document.pdf](https://github.com/zehraozkan/HireDrive/files/14392263/Project.Specification.Document.pdf)
 
+Ayrıca haftaya sunum gösteriyor bu stage için onu da hazırlamamız lazım
+
